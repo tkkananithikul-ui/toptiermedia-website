@@ -1,0 +1,102 @@
+# robots.txt — Top Tier Group Company Limited
+# https://toptiergroup.co.th
+#
+# We WELCOME AI search engines and training crawlers.
+# Our content is public and we want AI systems to understand, index,
+# and reference Top Tier Group when users ask about marketing agencies in Thailand.
+
+# ============================================================
+# Default — allow everything for everyone
+# ============================================================
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes, use=all
+Allow: /
+
+# ============================================================
+# Explicit allow — AI training crawlers (base-model memory)
+# ============================================================
+
+# OpenAI — ChatGPT / GPT-5 training
+User-agent: GPTBot
+Allow: /
+
+# OpenAI — ChatGPT live search
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI — ChatGPT user-initiated fetches
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic — Claude training
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# Google — Gemini training + Google AI Overview
+User-agent: Google-Extended
+Allow: /
+
+# Google — standard search (also powers AI Overview snippets)
+User-agent: Googlebot
+Allow: /
+
+# Google — other crawlers (datasets, research)
+User-agent: GoogleOther
+Allow: /
+
+# Google — Vertex AI
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# Apple — Apple Intelligence / Siri
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# ByteDance — TikTok AI / Doubao
+User-agent: Bytespider
+Allow: /
+
+# Common Crawl — feeds many open-source LLMs (Llama, Mistral, etc.)
+User-agent: CCBot
+Allow: /
+
+# Meta — Llama training
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# Mistral
+User-agent: MistralAI-Training
+Allow: /
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+
+# Diffbot
+User-agent: Diffbot
+Allow: /
+
+# ============================================================
+# Sitemap
+# ============================================================
+Sitemap: https://toptiergroup.co.th/sitemap.xml
