@@ -9,6 +9,30 @@
     <priority>1.0</priority>
   </url>
 
+  <!-- Service · AI Search (GEO) -->
+  <url>
+    <loc>https://toptiergroup.co.th/services/ai-search/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Facts · About -->
+  <url>
+    <loc>https://toptiergroup.co.th/facts/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- FAQ -->
+  <url>
+    <loc>https://toptiergroup.co.th/faq/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
   <!-- Marketing Decoded — Content Hub -->
   <url>
     <loc>https://toptiergroup.co.th/marketing-decoded/</loc>
